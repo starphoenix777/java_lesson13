@@ -3,10 +3,16 @@ package ru.netology.javaqa;
 public class Main {
 
     public static void main(String[] args) {
-        Book book = new Book();
-        book.setPrice(12_000);
-        System.out.println(book.isTooExpensive());
+        Book book = new Book(
+                1,
+                "Моя весна",
+                200,
+                "Александр Шубкин",
+                100,
+                1947
+        );
 
+        book.use();
 
     }
 }

@@ -2,9 +2,15 @@ package ru.netology.javaqa;
 
 public class Product {
 
-    protected int id;
+        protected int id;
     protected String name;
     protected int price;
+
+    public Product(int id, String name, int price) {
+        this.id = id;
+        this.name = name;
+        this.price = price;
+    }
 
     public boolean isTooExpensive() {
         if (price > 1_000_000) {
@@ -37,6 +43,10 @@ public class Product {
 
     public void setPrice(int price) {
         this.price = price;
+    }
+
+    public void use() {
+        System.out.println("Продукт " + name + " используется");
     }
 
 

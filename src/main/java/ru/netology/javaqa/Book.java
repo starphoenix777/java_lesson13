@@ -6,6 +6,19 @@ public class Book extends Product {
     private int pages;
     private int publishedYear;
 
+    public Book(int id, String name, int price, String author, int pages, int publishedYear) {
+        super(id, name, price);
+        this.author = author;
+        this.pages = pages;
+        this.publishedYear = publishedYear;
+
+    }
+
+    @Override
+    public void use() {
+        System.out.println("Читаем книгу: " + name);
+    }
+
     public boolean isTooExpensive() {
         if (price > 10_000) {
             return true;
